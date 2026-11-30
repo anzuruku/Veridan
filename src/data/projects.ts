@@ -11,7 +11,7 @@ export type Project = {
   failover?: { label: string; steps: string[] };
   url?: string;
   repoUrl?: string; // source code, shown as a second link when set
-  caseStudyUrl?: string; // on-site case study page, e.g. '/work/sokonort/'
+  caseStudyUrl?: string; // on-site case study page, e.g. '/portfolio/sokonort/'
 };
 
 export const projects: Project[] = [
@@ -31,7 +31,7 @@ export const projects: Project[] = [
     ],
     url: 'https://sudd-library.pages.dev/',
     repoUrl: 'https://github.com/anzuruku/Sudd-Library',
-    caseStudyUrl: '/work/sudd-library/',
+    caseStudyUrl: '/portfolio/sudd-library/',
   },
   {
     slug: 'sokonort',
@@ -48,7 +48,7 @@ export const projects: Project[] = [
       'Four user roles with database-level access rules',
     ],
     url: 'https://sokonort.web.app/',
-    caseStudyUrl: '/work/sokonort/',
+    caseStudyUrl: '/portfolio/sokonort/',
     failover: {
       label: 'If a photo upload fails, the next layer takes over.',
       steps: ['Cloudflare R2', 'Firebase Storage', 'Stored in the database'],

@@ -1,14 +1,16 @@
 // Everything the whole site needs to know about the business lives here.
 // To rename the business, change `brand` and `shortName`. The descriptions below follow it.
 
+export type NavItem = { label: string; href: string; children?: { label: string; href: string }[] };
+
 const brand = 'Veridan Digital';
 
 export const site = {
   name: brand,
   shortName: 'Veridan',
   url: 'https://veridandigital.pages.dev', // the live address, no trailing slash. Update when the domain changes.
-  headline: "Websites, AI agents and automation that keep working when the network doesn't.",
-  subhead: `${brand} is founder-led. We find what is slowing your work down, then build or arrange the fix, from your website to an assistant that answers customers while you are offline.`,
+  headline: "We build and run your business online, so it keeps working for you even when you're not.",
+  subhead: `${brand} is founder-led. We build websites, AI agents and automation, light and fast, so they work well even on a poor connection.`,
   description: `${brand} is a founder-led digital consultancy based in Uganda. We help businesses and schools find what is slowing their work down and put practical systems in place: websites, AI agents, automation and online admin.`,
   placeStory:
     'We build from a border town where connections drop and power cuts are normal, so what we make is built to keep working.',
@@ -27,11 +29,34 @@ export const site = {
   founder: 'Anzuruku Jacob',
   positioning: 'Reliable digital systems for businesses operating with limited connectivity and resources.',
   nav: [
-    { label: 'Services', href: '/services/' },
-    { label: 'Work', href: '/work/' },
+    {
+      label: 'Services',
+      href: '/services/',
+      children: [
+        { label: 'Websites', href: '/services/#startup-launch' },
+        { label: 'AI agents and automation', href: '/services/#ai-automation' },
+        { label: 'Improve your website', href: '/services/#website-improvement' },
+        { label: 'Care and admin plans', href: '/services/#website-care' },
+      ],
+    },
+    {
+      label: 'Portfolio',
+      href: '/portfolio/',
+      children: [
+        { label: 'Sudd Library', href: '/portfolio/sudd-library/' },
+        { label: 'SokoNort', href: '/portfolio/sokonort/' },
+      ],
+    },
     { label: 'How we work', href: '/how-we-work/' },
-    { label: 'About', href: '/about/' },
-  ],
+    {
+      label: 'About',
+      href: '/about/',
+      children: [
+        { label: 'Our story', href: '/about/' },
+        { label: 'Who you will work with', href: '/about/#team' },
+      ],
+    },
+  ] as NavItem[],
   proof: [
     'Live work, built and deployed by our founder',
     'A written scope before you pay',

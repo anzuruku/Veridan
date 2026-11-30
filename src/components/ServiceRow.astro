@@ -3,7 +3,7 @@ import type { Service } from '../data/services';
 const { service } = Astro.props as { service: Service };
 const soon = service.status === 'coming-soon';
 ---
-<article class:list={['service', { soon }]}>
+<article id={service.slug} class:list={['service', { soon }]}>
   <div class="service-intro">
     <h3>
       {service.name}
