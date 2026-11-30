@@ -252,3 +252,16 @@ blockquote footer { margin-top: 0.6rem; color: var(--mute); font-size: 0.95rem; 
     linear-gradient(180deg, #dbeafe 0%, var(--paper) 75%);
   background-size: 56px 56px, 56px 56px, 100% 100%;
 }
+
+/* Dropdown menus. Desktop: hover or keyboard focus opens a list under the item.
+   Phones: the list is always shown, indented, inside the Menu panel. */
+.nav-wide .has-sub { position: relative; }
+.nav-wide .has-sub > a { display: inline-block; padding: 1.4rem 0; }
+.nav-wide .sub { display: none; position: absolute; top: 100%; left: -0.75rem; min-width: 15rem; flex-direction: column; gap: 0; background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); padding: 0.4rem; box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08); z-index: 11; }
+.nav-wide .has-sub:hover > .sub, .nav-wide .has-sub:focus-within > .sub { display: block; }
+.nav-wide .sub a { display: block; padding: 0.6rem 0.75rem; border-radius: 6px; white-space: nowrap; }
+.nav-wide .sub a:hover { background: var(--bg-soft, #f4f7fb); color: var(--blue); }
+.menu > ul { max-height: calc(100vh - 6rem); overflow-y: auto; }
+.menu ul ul { position: static; min-width: 0; border: 0; padding: 0 0 0.25rem 0.9rem; }
+.menu li li a { padding: 0.45rem 0.75rem; font-weight: 400; font-size: 0.95rem; }
+.service, #team { scroll-margin-top: 5.5rem; }

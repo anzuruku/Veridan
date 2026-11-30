@@ -7,7 +7,16 @@ import { site } from '../data/site';
     <Logo />
     <nav class="nav-wide" aria-label="Main">
       <ul>
-        {site.nav.map((item) => <li><a href={item.href}>{item.label}</a></li>)}
+        {site.nav.map((item) => (
+          <li class:list={[{ 'has-sub': Boolean(item.children) }]}>
+            <a href={item.href}>{item.label}</a>
+            {item.children && (
+              <ul class="sub">
+                {item.children.map((child) => <li><a href={child.href}>{child.label}</a></li>)}
+              </ul>
+            )}
+          </li>
+        ))}
       </ul>
       <a class="btn btn-small" href="/contact/">Contact us</a>
     </nav>
@@ -15,7 +24,16 @@ import { site } from '../data/site';
       <summary>Menu</summary>
       <ul>
         <li><a href="/">Home</a></li>
-        {site.nav.map((item) => <li><a href={item.href}>{item.label}</a></li>)}
+        {site.nav.map((item) => (
+          <li>
+            <a href={item.href}>{item.label}</a>
+            {item.children && (
+              <ul class="sub-list">
+                {item.children.map((child) => <li><a href={child.href}>{child.label}</a></li>)}
+              </ul>
+            )}
+          </li>
+        ))}
         <li><a href="/contact/">Contact us</a></li>
       </ul>
     </details>

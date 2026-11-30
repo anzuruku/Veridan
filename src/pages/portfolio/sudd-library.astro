@@ -6,15 +6,15 @@ const breadcrumb = {
   '@type': 'BreadcrumbList',
   itemListElement: [
     { '@type': 'ListItem', position: 1, name: 'Home', item: `${site.url}/` },
-    { '@type': 'ListItem', position: 2, name: 'Work', item: `${site.url}/work/` },
-    { '@type': 'ListItem', position: 3, name: 'Sudd Library', item: `${site.url}/work/sudd-library/` },
+    { '@type': 'ListItem', position: 2, name: 'Portfolio', item: `${site.url}/portfolio/` },
+    { '@type': 'ListItem', position: 3, name: 'Sudd Library', item: `${site.url}/portfolio/sudd-library/` },
   ],
 };
 ---
 <Base
   title={`Sudd Library case study | ${site.name}`}
   description="Sudd Library is a free, open-source library of 95 curriculum resources and still growing for South Sudanese teachers and students. Built and deployed by our founder."
-  path="/work/sudd-library/"
+  path="/portfolio/sudd-library/"
 >
   <Fragment slot="head">
     <script type="application/ld+json" set:html={JSON.stringify(breadcrumb)} />
@@ -193,7 +193,7 @@ const breadcrumb = {
       <p>We reply within {site.replyTime}. See <a href="/services/">what we offer and what it costs</a>.</p>
       <div class="actions">
         <a class="btn btn-amber" href="/contact/">Contact us</a>
-        <a class="btn btn-light" href="/work/">Back to all work</a>
+        <a class="btn btn-light" href="/portfolio/">Back to the portfolio</a>
       </div>
     </div>
   </section>
