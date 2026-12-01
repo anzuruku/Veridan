@@ -86,10 +86,10 @@ export const services: Service[] = [
       'Basic search setup (SEO), including page titles and descriptions',
       'A redesign of key pages, if the audit shows it is needed',
     ],
-    price: 'From UGX 250,000',
-    priceUsd: 'From US$120 outside Uganda',
+    price: 'Fixes from UGX 250,000',
+    priceUsd: 'Fixes from US$120 outside Uganda',
     related: { label: 'Not sure yet? Get a free website review', href: '/free-audit/' },
-    timeline: 'Agreed in writing after the audit',
+    timeline: 'Agreed in writing after the audit. Migrations, certificate or hosting recovery and rebuilds are quoted after the free review',
     status: 'live',
   },
   {
