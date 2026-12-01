@@ -13,7 +13,7 @@ export const site = {
   subhead: `${brand} is founder-led. We build websites, AI agents and automation, light and fast, so they work well even on a poor connection.`,
   description: `${brand} is a founder-led digital consultancy based in Uganda, working with clients in Uganda and South Sudan. We help businesses and schools find what is slowing their work down and put practical systems in place: websites, AI agents, automation and online admin.`,
   placeStory:
-    'We build from a border town where connections drop and power cuts are normal, so what we make is built to keep working.',
+    'We build from a border town where connections drop and power cuts are normal, so what we make is light, fast and built to keep working.',
   handover:
     'You own what you pay for. At handover we transfer all accounts, files and logins, and show you how to run it.',
   teamLine:
