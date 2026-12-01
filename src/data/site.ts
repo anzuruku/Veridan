@@ -11,14 +11,14 @@ export const site = {
   url: 'https://veridandigital.pages.dev', // the live address, no trailing slash. Update when the domain changes.
   headline: "We build and run your business online, so it keeps working for you even when you're not.",
   subhead: `${brand} is founder-led. We build websites, AI agents and automation, light and fast, so they work well even on a poor connection.`,
-  description: `${brand} is a founder-led digital consultancy based in Uganda. We help businesses and schools find what is slowing their work down and put practical systems in place: websites, AI agents, automation and online admin.`,
+  description: `${brand} is a founder-led digital consultancy based in Uganda, working with clients in Uganda and South Sudan. We help businesses and schools find what is slowing their work down and put practical systems in place: websites, AI agents, automation and online admin.`,
   placeStory:
     'We build from a border town where connections drop and power cuts are normal, so what we make is built to keep working.',
   handover:
     'You own what you pay for. At handover we transfer all accounts, files and logins, and show you how to run it.',
   teamLine:
     'We are founder-led. You deal directly with the founder, and we bring in specialists when a project needs them.',
-  location: 'Based in Uganda, working worldwide.',
+  location: 'Based in Uganda, serving Uganda and South Sudan.',
   email: 'jacobanzuruku@gmail.com', // temporary. Replace with a business email once the domain is bought.
   whatsapp: '256761634749', // digits only with country code. Leave empty to hide the button.
   linkedinUrl: '', // company LinkedIn page address. Leave empty until the page is active.
