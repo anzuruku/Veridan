@@ -1,7 +1,7 @@
 // To add a service, add one entry here. The homepage and the Services page update by themselves.
 // tier: 'core' services are the main offer and are shown first. 'supporting' services are shown below them.
 // status: 'live' shows normally. 'coming-soon' shows a dashed row with a badge.
-// price / timeline: leave price empty to show "Ask for a quote". priceUsd is the separate price for clients outside Uganda.
+// price / timeline: leave price empty to show "Ask for a quote". priceUsd is the separate price for clients outside East Africa.
 
 export type Service = {
   slug: string;
@@ -30,7 +30,7 @@ export const services: Service[] = [
       '30 days of support after launch, including fixes',
     ],
     price: 'From UGX 1,000,000',
-    priceUsd: 'From US$600 outside Uganda',
+    priceUsd: 'From US$600 outside East Africa',
     related: { label: 'See related work: SokoNort', href: '/portfolio/sokonort/' },
     timeline: 'Typically 1 to 2 weeks',
     status: 'live',
@@ -50,7 +50,7 @@ export const services: Service[] = [
       'Two rounds of revisions',
     ],
     price: 'From UGX 1,200,000',
-    priceUsd: 'From US$700 outside Uganda',
+    priceUsd: 'From US$700 outside East Africa',
     related: { label: 'See related work: Sudd Library', href: '/portfolio/sudd-library/' },
     timeline: 'Typically 2 to 3 weeks, once we have your content',
     status: 'live',
@@ -70,7 +70,7 @@ export const services: Service[] = [
       'Updating your details, including payment information, with your written approval',
     ],
     price: 'From UGX 350,000 a month',
-    priceUsd: 'From US$200 a month outside Uganda',
+    priceUsd: 'From US$200 a month outside East Africa',
     timeline: 'Monthly, agreed in writing',
     status: 'live',
   },
@@ -87,7 +87,7 @@ export const services: Service[] = [
       'A redesign of key pages, if the audit shows it is needed',
     ],
     price: 'Fixes from UGX 250,000',
-    priceUsd: 'Fixes from US$120 outside Uganda',
+    priceUsd: 'Fixes from US$120 outside East Africa',
     related: { label: 'Not sure yet? Get a free website review', href: '/free-audit/' },
     timeline: 'Agreed in writing after the audit. Migrations, certificate or hosting recovery and rebuilds are quoted after the free review',
     status: 'live',
@@ -105,7 +105,7 @@ export const services: Service[] = [
       'Replies within one working day',
     ],
     price: 'From UGX 150,000 a month',
-    priceUsd: 'From US$80 a month outside Uganda',
+    priceUsd: 'From US$80 a month outside East Africa',
     timeline: 'Annual contract, agreed in writing',
     status: 'live',
   },
