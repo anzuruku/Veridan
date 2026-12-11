@@ -58,7 +58,7 @@ export const site = {
     },
   ] as NavItem[],
   proof: [
-    'Live work, built and deployed by our founder',
+    'Live work, built and deployed by Veridan Digital',
     'A written scope before you pay',
     'Pay in milestones, as work is delivered',
   ],
