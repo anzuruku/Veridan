@@ -8,7 +8,7 @@ const liveProjects = projects.filter((p) => p.live);
 ---
 <Base
   title={`Portfolio | ${site.name}`}
-  description={`Live projects built and deployed by the founder of ${site.name}.`}
+  description={`Live projects built and deployed by ${site.name}, led by its founder.`}
   path="/portfolio/"
 >
   <section>
@@ -16,8 +16,8 @@ const liveProjects = projects.filter((p) => p.live);
       <div class="section-head">
         <h1>Portfolio</h1>
         <p>
-          Our live projects were designed, built and deployed by our founder, who uses modern tools to build faster and
-          tests every system himself before launch.
+          Our live projects were designed, built and deployed by {site.name}, led by our founder. We use modern tools to build faster, and
+          test every system before launch.
         </p>
       </div>
       {liveProjects.map((project) => <ProjectBlock project={project} />)}
