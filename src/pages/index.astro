@@ -1,6 +1,5 @@
 ---
 import Base from '../layouts/Base.astro';
-import ServiceCarousel from '../components/ServiceCarousel.astro';
 import { site } from '../data/site';
 import { projects } from '../data/projects';
 import { team } from '../data/team';
@@ -20,7 +19,16 @@ const founder = team[0];
         </div>
         <p class="location">{site.location}</p>
       </div>
-      <ServiceCarousel />
+      <figure class="hero-phones">
+        <div class="phones">
+          {liveProjects.filter((p) => p.image).slice(0, 2).map((p, i) => (
+            <a class={`phone phone-${i}`} href={p.caseStudyUrl ?? '/portfolio/'} aria-label={`${p.name}: read the case study`}>
+              <img src={p.image!.src} alt={p.image!.alt} width="600" height="1343" decoding="async" loading={i === 0 ? 'eager' : 'lazy'} />
+            </a>
+          ))}
+        </div>
+        <figcaption>Built and deployed by our founder. <a href="/portfolio/">See the portfolio</a></figcaption>
+      </figure>
     </div>
   </section>
 
@@ -111,6 +119,13 @@ const founder = team[0];
   .teaser p {
     margin: 0;
   }
+  .hero-phones { margin: 0; display: grid; gap: 1rem; justify-items: center; }
+  .phones { display: flex; gap: 1rem; align-items: flex-start; }
+  .phone { display: block; width: 8.5rem; border-radius: 18px; overflow: hidden; border: 1px solid var(--line); box-shadow: 0 18px 40px rgba(15, 23, 42, 0.18); background: var(--white); }
+  .phone img { display: block; width: 100%; height: auto; }
+  .phone-1 { margin-top: 2.5rem; }
+  .hero-phones figcaption { color: var(--mute); font-size: 0.95rem; text-align: center; }
+  @media (min-width: 900px) { .phone { width: 10.5rem; } }
   .home-projects { list-style: none; padding: 0; margin: 0 0 1.5rem; display: grid; gap: 1.25rem; }
   .home-project { display: grid; grid-template-columns: 7.5rem 1fr; gap: 1.1rem; align-items: start; padding: 1.1rem; background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); }
   .home-shot { display: block; border-radius: 12px; overflow: hidden; border: 1px solid var(--line); box-shadow: 0 6px 18px rgba(15, 23, 42, 0.1); }
