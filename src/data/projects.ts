@@ -12,6 +12,7 @@ export type Project = {
   url?: string;
   repoUrl?: string; // source code, shown as a second link when set
   caseStudyUrl?: string; // on-site case study page, e.g. '/portfolio/sokonort/'
+  image?: { src: string; alt: string }; // phone screenshot, 600 x 1343
 };
 
 export const projects: Project[] = [
@@ -32,6 +33,7 @@ export const projects: Project[] = [
     url: 'https://sudd-library.pages.dev/',
     repoUrl: 'https://github.com/anzuruku/Sudd-Library',
     caseStudyUrl: '/portfolio/sudd-library/',
+    image: { src: '/case-studies/sudd-library/homepage.webp', alt: 'Sudd Library home page on a phone' },
   },
   {
     slug: 'sokonort',
@@ -49,6 +51,7 @@ export const projects: Project[] = [
     ],
     url: 'https://sokonort.web.app/',
     caseStudyUrl: '/portfolio/sokonort/',
+    image: { src: '/case-studies/sokonort/homepage.webp', alt: 'SokoNort home page on a phone' },
     failover: {
       label: 'If a photo upload fails, the next layer takes over.',
       steps: ['Cloudflare R2', 'Firebase Storage', 'Stored in the database'],

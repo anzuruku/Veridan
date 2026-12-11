@@ -3,8 +3,10 @@ import Base from '../layouts/Base.astro';
 import ServiceCarousel from '../components/ServiceCarousel.astro';
 import { site } from '../data/site';
 import { projects } from '../data/projects';
+import { team } from '../data/team';
 
 const liveProjects = projects.filter((p) => p.live);
+const founder = team[0];
 ---
 <Base>
   <section class="hero">
@@ -48,14 +50,40 @@ const liveProjects = projects.filter((p) => p.live);
         <h2>What we have built</h2>
         <p>{liveProjects.length} live projects, built and deployed by our founder.</p>
       </div>
-      <ul class="case-links">
-        {liveProjects.filter((p) => p.caseStudyUrl).map((p) => (
-          <li><a href={p.caseStudyUrl}>{p.name}: read the case study</a></li>
+      <ul class="home-projects">
+        {liveProjects.map((p) => (
+          <li class="home-project">
+            {p.image && (
+              <a class="home-shot" href={p.caseStudyUrl ?? p.url} tabindex="-1" aria-hidden="true">
+                <img src={p.image.src} alt="" width="600" height="1343" loading="lazy" decoding="async" />
+              </a>
+            )}
+            <div class="home-project-body">
+              <p class="eyebrow">{p.type}</p>
+              <h3>{p.name}</h3>
+              <p>{p.summary}</p>
+              {p.caseStudyUrl && <p><a href={p.caseStudyUrl}>Read the case study</a></p>}
+            </div>
+          </li>
         ))}
       </ul>
       <p><a href="/portfolio/">See the full portfolio</a></p>
     </div>
   </section>
+
+  {founder && (
+    <section>
+      <div class="wrap founder">
+        {founder.photo && <img class="founder-photo" src={founder.photo} alt={`Photo of ${founder.name}`} width="96" height="96" loading="lazy" />}
+        <div>
+          <p class="eyebrow">Who you will work with</p>
+          <h2>{founder.name}, {founder.role.toLowerCase()}</h2>
+          <p>{founder.bio}</p>
+          <p><a href="/about/#team">Meet the team</a></p>
+        </div>
+      </div>
+    </section>
+  )}
 
   <section class="cta">
     <div class="wrap cta-inner">
@@ -83,12 +111,20 @@ const liveProjects = projects.filter((p) => p.live);
   .teaser p {
     margin: 0;
   }
-  .case-links {
-    list-style: none;
-    padding: 0;
-    margin: 0 0 1.25rem;
-    display: grid;
-    gap: 0.5rem;
+  .home-projects { list-style: none; padding: 0; margin: 0 0 1.5rem; display: grid; gap: 1.25rem; }
+  .home-project { display: grid; grid-template-columns: 7.5rem 1fr; gap: 1.1rem; align-items: start; padding: 1.1rem; background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); }
+  .home-shot { display: block; border-radius: 12px; overflow: hidden; border: 1px solid var(--line); box-shadow: 0 6px 18px rgba(15, 23, 42, 0.1); }
+  .home-shot img { display: block; width: 100%; height: auto; }
+  .home-project-body { display: grid; gap: 0.4rem; align-content: start; }
+  .home-project-body h3, .home-project-body p { margin: 0; }
+  .founder { display: grid; gap: 1.25rem; align-items: center; }
+  .founder h2 { margin: 0.25rem 0 0.6rem; }
+  .founder p { margin: 0 0 0.6rem; }
+  .founder-photo { width: 96px; height: 96px; border-radius: 50%; object-fit: cover; }
+  @media (min-width: 900px) {
+    .home-projects { grid-template-columns: repeat(2, 1fr); }
+    .home-project { grid-template-columns: 9rem 1fr; }
+    .founder { grid-template-columns: 96px 1fr; gap: 2rem; }
   }
   @media (min-width: 720px) {
     .teaser {

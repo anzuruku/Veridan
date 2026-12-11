@@ -266,3 +266,7 @@ blockquote footer { margin-top: 0.6rem; color: var(--mute); font-size: 0.95rem; 
 .menu ul ul { position: static; min-width: 0; border: 0; padding: 0 0 0.25rem 0.9rem; }
 .menu li li a { padding: 0.45rem 0.75rem; font-weight: 400; font-size: 0.95rem; }
 .service, #team { scroll-margin-top: 5.5rem; }
+
+/* Phone screenshots in the portfolio */
+.shot { margin: 0 0 1.25rem; max-width: 15rem; border-radius: 18px; overflow: hidden; border: 1px solid var(--line); box-shadow: 0 10px 28px rgba(15, 23, 42, 0.12); }
+.shot img { display: block; width: 100%; height: auto; }
