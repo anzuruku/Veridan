@@ -227,6 +227,7 @@ blockquote footer { margin-top: 0.6rem; color: var(--mute); font-size: 0.95rem; 
 .fbottom a { color: #94a3b8; margin-left: 14px; }
 .legal { max-width: 720px; padding: 64px 24px; }
 .legal h1 { font-size: 2.2rem; margin-bottom: 12px; }
+.legal .meta { color: #64748b; font-size: 0.9rem; }
 .legal h2 { font-size: 1.25rem; margin: 28px 0 8px; }
 .legal p, .legal li { color: var(--navy-text, #1e293b); }
 .draft { background: #fff4e5; border-left: 4px solid var(--accent); padding: 10px 14px; font-size: 14px; }
