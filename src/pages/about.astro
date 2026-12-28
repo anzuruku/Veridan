@@ -3,26 +3,59 @@ import Base from '../layouts/Base.astro';
 import { site } from '../data/site';
 import { team } from '../data/team';
 import TeamSection from '../components/TeamSection.astro';
+
+const beliefs = [
+  { title: 'Useful comes before impressive', text: 'A tool is only good if people use it.' },
+  { title: 'Simple is a strength', text: 'You should understand what you are paying for.' },
+  { title: 'Honesty builds trust', text: 'We say what we can do, and what we cannot.' },
+  { title: 'Work should last', text: 'We build for the years after launch, not only launch day.' },
+  { title: 'We never stop learning', text: 'Technology changes, and we grow with it.' },
+];
 ---
 <Base
   title={`About | ${site.name}`}
-  description="Who we are: a founder-led digital consultancy based in Uganda, serving Uganda and South Sudan, building and running businesses online."
+  description={`Why ${site.name} exists: our mission, our vision and what we believe.`}
   path="/about/"
 >
   <section class="about">
     <div class="wrap">
-      <div class="about-copy">
-        <h1>We work alongside you, not just for you.</h1>
-        <p>{site.teamLine}</p>
-        <p>{site.placeStory}</p>
-        <p>
-          We make use of modern tools, including AI, to deliver faster and keep prices fair. A person designs, builds,
-          tests and checks every system before it reaches you.
-        </p>
-        <p class="partners">
-          You always know the person responsible for your work, and the founder answers for every result.
-        </p>
+      <div class="section-head">
+        <p class="eyebrow">About {site.name}</p>
+        <h1>Reliable digital systems. Built to keep working.</h1>
       </div>
+      <div class="about-blocks">
+        <div class="about-copy">
+          <h2>Why we exist</h2>
+          <p>
+            Technology should make work easier. Too often it is costly, confusing or abandoned soon after it is set
+            up. We started {site.name} to build things people can depend on.
+          </p>
+        </div>
+        <div class="about-copy">
+          <h2>Our mission</h2>
+          <p>To help people and organisations work better through practical, reliable digital solutions.</p>
+        </div>
+        <div class="about-copy">
+          <h2>Our vision</h2>
+          <p>A future where any organisation, whatever its size or location, has technology that works for it.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <h2>What we believe</h2>
+      </div>
+      <ul class="beliefs">
+        {beliefs.map((belief) => (
+          <li>
+            <h3>{belief.title}</h3>
+            <p>{belief.text}</p>
+          </li>
+        ))}
+      </ul>
     </div>
   </section>
 
@@ -31,6 +64,10 @@ import TeamSection from '../components/TeamSection.astro';
       <div class="section-head">
         <p class="eyebrow">Team</p>
         <h2>Who you will work with</h2>
+        <p>
+          {site.name} was founded by {site.founder} in Uganda. We work remotely and bring in the right skills for each
+          project.
+        </p>
       </div>
       <TeamSection members={team} />
     </div>
@@ -40,8 +77,23 @@ import TeamSection from '../components/TeamSection.astro';
     <div class="wrap cta-inner">
       <h2>Want to work with us?</h2>
       <div class="actions">
-        <a class="btn btn-amber" href="/contact/">Contact us</a>
+        <a class="btn btn-amber" href="/contact/">Talk to us</a>
+        <a class="btn btn-light" href="/portfolio/">See our work</a>
       </div>
     </div>
   </section>
 </Base>
+
+<style>
+  .about-blocks { display: grid; gap: 2rem; }
+  .about-copy { align-content: start; gap: 0.6rem; }
+  .about-copy h2 { font-size: 1.35rem; }
+  .beliefs { list-style: none; margin: 0; padding: 0; display: grid; gap: 1.75rem; }
+  .beliefs li { display: grid; gap: 0.4rem; align-content: start; padding-top: 1rem; border-top: 3px solid var(--blue); }
+  .beliefs p { color: var(--mute); }
+  @media (min-width: 640px) { .beliefs { grid-template-columns: repeat(2, 1fr); } }
+  @media (min-width: 900px) {
+    .about-blocks { grid-template-columns: repeat(3, 1fr); gap: 3rem; }
+    .beliefs { grid-template-columns: repeat(3, 1fr); }
+  }
+</style>
