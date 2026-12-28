@@ -27,6 +27,7 @@ export const site = {
   turnstileSiteKey: '', // public site key from Cloudflare Turnstile. Leave empty to hide the bot check.
   replyTime: 'one working day',
   founder: 'Anzuruku Jacob',
+  tagline: 'Reliable digital systems. Built to keep working.',
   positioning: 'Reliable digital systems for businesses operating with limited connectivity and resources.',
   nav: [
     {

@@ -21,16 +21,13 @@ const beliefs = [
     <div class="wrap">
       <div class="section-head">
         <p class="eyebrow">About {site.name}</p>
-        <h1>Reliable digital systems. Built to keep working.</h1>
+        <h1>Why we exist</h1>
+        <p>
+          Technology should make work easier. Too often it is costly, confusing or abandoned soon after it is set
+          up. We started {site.name} to build things people can depend on.
+        </p>
       </div>
       <div class="about-blocks">
-        <div class="about-copy">
-          <h2>Why we exist</h2>
-          <p>
-            Technology should make work easier. Too often it is costly, confusing or abandoned soon after it is set
-            up. We started {site.name} to build things people can depend on.
-          </p>
-        </div>
         <div class="about-copy">
           <h2>Our mission</h2>
           <p>To help people and organisations work better through practical, reliable digital solutions.</p>
@@ -93,7 +90,7 @@ const beliefs = [
   .beliefs p { color: var(--mute); }
   @media (min-width: 640px) { .beliefs { grid-template-columns: repeat(2, 1fr); } }
   @media (min-width: 900px) {
-    .about-blocks { grid-template-columns: repeat(3, 1fr); gap: 3rem; }
+    .about-blocks { grid-template-columns: repeat(2, 1fr); gap: 3rem; }
     .beliefs { grid-template-columns: repeat(3, 1fr); }
   }
 </style>
